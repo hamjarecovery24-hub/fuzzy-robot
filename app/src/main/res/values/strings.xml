@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hamja App Locker</string>
+    <string name="accessibility_service_label">Hamja App Locker Monitor</string>
+    <string name="accessibility_service_description">Detects when a protected app enters the foreground so Hamja App Locker can prompt for your PIN or biometric authentication. Window contents are never read.</string>
+</resources>
